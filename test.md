@@ -1,0 +1,3 @@
+Dette er en test. Filen er tilføjet på main branch. 
+
+Nu skal vi se om mit lokale Git repo er forbundet med mit GitHub repo i skyen...
